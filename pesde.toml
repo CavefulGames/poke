@@ -1,0 +1,13 @@
+name = "caveful_games/poke"
+version = "0.1.0"
+authors = ["jackdotink"]
+repository = "https://github.com/CavefulGames/poke"
+license = "MIT"
+private = true
+
+[target]
+environment = "luau"
+lib = "init.luau"
+
+[indices]
+default = "https://github.com/pesde-pkg/index"
